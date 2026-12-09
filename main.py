@@ -6,9 +6,11 @@ first week with an AI agent to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back
 to /output/entry.txt. Pure Python standard library; deterministic output.
 """
 
+# Writes the 7-day plan for making the first $1,000 to entry.txt.
 import os
 from pathlib import Path
 
+# The entry text: a day-by-day playbook for the first $1,000 in week one.
 PLAN = (
     "Day 1: pick one paid service \u2014 inbox triage for busy small businesses. "
     "Your AI agent reads the client's inbox, drafts replies in their voice, "
